@@ -10,6 +10,7 @@ namespace Assigment_5
     {
         static void Main(string[] args)
         {
+
             #region Theoritcal Questions
             //Answer 1: An interface in C# is a contract that defines a set of methods, properties, events, or indexers without providing any implementation. It specifies what a class must do, but not how it does it. We use interfaces instead of depending on concrete classes directly for several reasons: 
             //1. Abstraction: Interfaces allow us to abstract away the implementation details and focus on the behavior of the objects. This promotes a cleaner and more modular design.
